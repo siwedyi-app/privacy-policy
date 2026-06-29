@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIWEDYI - Privacy Policy | سياسة الخصوصية</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.8;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #6C63FF, #8B5CF6);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+        }
+        .header img { width: 80px; height: 80px; border-radius: 50%; margin-bottom: 10px; }
+        .header h1 { font-size: 28px; margin-bottom: 5px; }
+        .header p { font-size: 14px; opacity: 0.9; }
+        .lang-switcher {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        .lang-btn {
+            padding: 10px 20px;
+            border: 2px solid #6C63FF;
+            border-radius: 25px;
+            background: white;
+            color: #6C63FF;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+        .lang-btn:hover, .lang-btn.active {
+            background: #6C63FF;
+            color: white;
+        }
+        .content { display: none; }
+        .content.active { display: block; }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            margin: 16px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .card h2 {
+            color: #6C63FF;
+            font-size: 20px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .card h3 { color: #333; font-size: 16px; margin: 12px 0 8px; }
+        .card ul { padding-right: 20px; padding-left: 20px; }
+        .card li { margin-bottom: 6px; }
+        .highlight {
+            background: #f0efff;
+            border-right: 4px solid #6C63FF;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            font-size: 13px;
+        }
+        .emoji { font-size: 24px; }
+        @media (max-width: 600px) {
+            .header h1 { font-size: 22px; }
+            .card { padding: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>🚗 SIWEDYI</h1>
+    <p>ⵢⵉⴷⴽ ⴰⵔ ⵜⴰⴷⴷⴰⵔⵜⴽ</p>
+</div>
+
+<div class="container">
+    <div class="lang-switcher">
+        <button class="lang-btn active" onclick="showLang('ar')">🇩🇿 العربية</button>
+        <button class="lang-btn" onclick="showLang('fr')">🇫🇷 Français</button>
+        <button class="lang-btn" onclick="showLang('en')">🇬🇧 English</button>
+    </div>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━ العربية ━━━━━━━━━━━━━━━━━━━━ -->
+    <div id="ar" class="content active" dir="rtl">
+        <div class="card">
+            <h2>📋 سياسة الخصوصية والشروط والأحكام</h2>
+            <p>آخر تحديث: يونيو 2025</p>
+        </div>
+
+        <div class="card">
+            <h2>🚗 تعريف التطبيق</h2>
+            <p>SIWEDYI (سيوديي) هو تطبيق جزائري للتوصيل يهدف إلى ربط السائقين بالمسافرين لتسهيل التنقل بين المدن الجزائرية. التطبيق يعمل كمنصة وسيطة للتواصل بين الطرفين فقط.</p>
+        </div>
+
+        <div class="card">
+            <h2>📊 البيانات التي نجمعها</h2>
+            <h3>بيانات التسجيل:</h3>
+            <ul>
+                <li>الاسم الكامل</li>
+                <li>رقم الهاتف</li>
+                <li>البريد الإلكتروني</li>
+                <li>كلمة المرور (مشفرة)</li>
+                <li>نوع الحساب (سائق أو مسافر)</li>
+            </ul>
+            <h3>بيانات السائق الإضافية:</h3>
+            <ul>
+                <li>نوع السيارة</li>
+                <li>عدد المقاعد المتاحة</li>
+                <li>مدينة الإقامة</li>
+            </ul>
+            <h3>بيانات الاستخدام:</h3>
+            <ul>
+                <li>تفاصيل الرحلات المنشورة (المسار، التاريخ، الوقت، السعر)</li>
+                <li>الحجوزات وحالتها</li>
+                <li>التقييمات والتعليقات</li>
+                <li>الإشعارات</li>
+            </ul>
+            <h3>بيانات تقنية:</h3>
+            <ul>
+                <li>رمز FCM للإشعارات</li>
+                <li>معرف OneSignal</li>
+                <li>معلومات الجهاز (نظام التشغيل، الإصدار)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🎯 لماذا نجمع هذه البيانات</h2>
+            <ul>
+                <li>لإنشاء وإدارة حسابك</li>
+                <li>لتمكينك من نشر الرحلات أو حجز المقاعد</li>
+                <li>لإرسال إشعارات مهمة (حجوزات، قبول، رفض)</li>
+                <li>لتمكين التواصل بين السائق والمسافر</li>
+                <li>لنظام التقييمات لتحسين جودة الخدمة</li>
+                <li>لمنع التلاعب وحماية المستخدمين</li>
+                <li>لإدارة الاشتراكات (للسائقين)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔒 كيف نحفظ بياناتك</h2>
+            <div class="highlight">
+                <p>نستخدم خدمات <strong>Google Firebase</strong> لحفظ البيانات بشكل آمن، وتشمل:</p>
+                <ul>
+                    <li><strong>Firebase Authentication</strong>: لتأمين تسجيل الدخول</li>
+                    <li><strong>Cloud Firestore</strong>: لحفظ البيانات مشفرة</li>
+                    <li><strong>Firebase Cloud Messaging</strong>: للإشعارات</li>
+                </ul>
+            </div>
+            <p>جميع البيانات محفوظة في خوادم Google الآمنة المتوافقة مع معايير الأمان العالمية.</p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 مشاركة البيانات</h2>
+            <p><strong>لا نبيع أو نشارك بياناتك الشخصية مع أطراف ثالثة.</strong></p>
+            <p>قد تتم مشاركة بعض المعلومات في الحالات التالية فقط:</p>
+            <ul>
+                <li>بين السائق والمسافر عند قبول الحجز (الاسم ورقم الهاتف فقط)</li>
+                <li>مع إدارة التطبيق لأغراض الدعم وحل المشكلات</li>
+                <li>بأمر قضائي وفقاً للقانون الجزائري</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🛡️ حماية البيانات</h2>
+            <ul>
+                <li>كلمات المرور مشفرة ولا يمكن لأحد الاطلاع عليها</li>
+                <li>الاتصالات مشفرة عبر HTTPS</li>
+                <li>قواعد أمان صارمة في Firestore</li>
+                <li>فصل صلاحيات المستخدمين (سائق، مسافر، مشرف)</li>
+                <li>نظام كشف التلاعب والمخالفات</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>👤 حقوق المستخدم</h2>
+            <p>لديك الحق في:</p>
+            <ul>
+                <li>✅ تعديل بياناتك الشخصية (الاسم) في أي وقت</li>
+                <li>✅ حذف حسابك نهائياً من داخل التطبيق</li>
+                <li>✅ طلب نسخة من بياناتك</li>
+                <li>✅ إيقاف الإشعارات من إعدادات الهاتف</li>
+                <li>✅ التواصل مع الإدارة عبر صفحات التواصل الاجتماعي</li>
+            </ul>
+            <div class="highlight">
+                <p>⚠️ عند حذف الحساب، يتم حذف جميع البيانات المرتبطة بك نهائياً (الرحلات، الحجوزات، التقييمات، الإشعارات).</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📱 الإشعارات والتحليلات</h2>
+            <p>نستخدم:</p>
+            <ul>
+                <li><strong>OneSignal</strong>: لإرسال إشعارات Push (حجوزات، تحديثات)</li>
+                <li><strong>Firebase Cloud Messaging</strong>: للإشعارات داخل التطبيق</li>
+            </ul>
+            <p>لا نستخدم ملفات تعريف الارتباط (Cookies). لا نستخدم أدوات تحليلات متقدمة أو تتبع الموقع الجغرافي.</p>
+        </div>
+
+        <div class="card">
+            <h2>👶 خصوصية الأطفال</h2>
+            <div class="highlight">
+                <p>⚠️ هذا التطبيق <strong>غير مخصص لمن هم دون 18 سنة</strong>. لا نجمع بيانات الأطفال عمداً. إذا اكتشفنا أن مستخدماً دون 18 سنة قد سجّل حساباً، سيتم حذفه فوراً.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📞 التواصل معنا</h2>
+            <p>لأي استفسار أو شكوى أو طلب يتعلق بالخصوصية:</p>
+            <ul>
+                <li>📧 عبر صفحات التواصل الاجتماعي الرسمية داخل التطبيق</li>
+                <li>📱 من خلال قسم "تواصل معنا" في التطبيق</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>📋 الشروط والأحكام</h2>
+            <ol>
+                <li>يهدف التطبيق إلى توفير منصة إلكترونية للتواصل بين السائقين والمسافرين فقط.</li>
+                <li>يلتزم جميع المستخدمين بتقديم معلومات صحيحة ودقيقة.</li>
+                <li>يتحمل السائق مسؤولية صحة معلومات الرحلة، ويتحمل المسافر مسؤولية التأكد من التفاصيل.</li>
+                <li>يمنع استخدام التطبيق للإساءة أو التهديد أو أي سلوك غير لائق.</li>
+                <li>يمنع إنشاء رحلات وهمية أو تقديم معلومات مضللة.</li>
+                <li>يمنع استخدام نظام التقييمات للإساءة أو الانتقام.</li>
+                <li>تحتفظ الإدارة بحق الإنذار أو التقييد أو التعليق أو الحظر عند مخالفة الشروط.</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2>🛡️ إخلاء المسؤولية</h2>
+            <ul>
+                <li>التطبيق منصة وسيطة فقط ولا يعتبر طرفاً في أي رحلة أو اتفاق.</li>
+                <li>لا تتحمل الإدارة مسؤولية الحوادث أو الإصابات أو الأضرار أو الخسائر.</li>
+                <li>لا تتحمل الإدارة مسؤولية تصرفات المستخدمين أو التزامهم بالمواعيد.</li>
+                <li>لا تتحمل الإدارة مسؤولية فقدان أو سرقة أو تلف الأمتعة.</li>
+                <li>أي مبالغ مالية أو معاملات بين المستخدمين هي مسؤوليتهم الشخصية.</li>
+                <li>يوافق جميع المستخدمين على استخدام التطبيق على مسؤوليتهم الشخصية الكاملة.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔄 تحديث السياسة</h2>
+            <p>قد نقوم بتحديث هذه السياسة من وقت لآخر. سيتم إشعارك بأي تغييرات جوهرية عبر التطبيق. يعتبر استمرار استخدام التطبيق موافقة على التعديلات.</p>
+            <div class="highlight">
+                <p>📅 تاريخ آخر تحديث: <strong>يونيو 2025</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━ ENGLISH ━━━━━━━━━━━━━━━━━━━━ -->
+    <div id="en" class="content" dir="ltr">
+        <div class="card">
+            <h2>📋 Privacy Policy, Terms and Conditions</h2>
+            <p>Last updated: June 2025</p>
+        </div>
+
+        <div class="card">
+            <h2>🚗 About the App</h2>
+            <p>SIWEDYI is an Algerian ride-sharing application that connects drivers with passengers to facilitate inter-city travel in Algeria. The app serves as an intermediary platform for communication between both parties only.</p>
+        </div>
+
+        <div class="card">
+            <h2>📊 Data We Collect</h2>
+            <h3>Registration Data:</h3>
+            <ul>
+                <li>Full name</li>
+                <li>Phone number</li>
+                <li>Email address</li>
+                <li>Password (encrypted)</li>
+                <li>Account type (driver or passenger)</li>
+            </ul>
+            <h3>Additional Driver Data:</h3>
+            <ul>
+                <li>Car type</li>
+                <li>Available seats</li>
+                <li>City of residence</li>
+            </ul>
+            <h3>Usage Data:</h3>
+            <ul>
+                <li>Trip details (route, date, time, price)</li>
+                <li>Bookings and their status</li>
+                <li>Ratings and reviews</li>
+                <li>Notifications</li>
+            </ul>
+            <h3>Technical Data:</h3>
+            <ul>
+                <li>FCM token for notifications</li>
+                <li>OneSignal identifier</li>
+                <li>Device information (OS, version)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Why We Collect This Data</h2>
+            <ul>
+                <li>To create and manage your account</li>
+                <li>To enable trip publishing or seat booking</li>
+                <li>To send important notifications</li>
+                <li>To enable communication between driver and passenger</li>
+                <li>To maintain the rating system for service quality</li>
+                <li>To prevent fraud and protect users</li>
+                <li>To manage subscriptions (for drivers)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔒 How We Store Your Data</h2>
+            <div class="highlight">
+                <p>We use <strong>Google Firebase</strong> services for secure data storage:</p>
+                <ul>
+                    <li><strong>Firebase Authentication</strong>: Secure login</li>
+                    <li><strong>Cloud Firestore</strong>: Encrypted data storage</li>
+                    <li><strong>Firebase Cloud Messaging</strong>: Notifications</li>
+                </ul>
+            </div>
+            <p>All data is stored on Google's secure servers compliant with international security standards.</p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 Data Sharing</h2>
+            <p><strong>We do not sell or share your personal data with third parties.</strong></p>
+            <p>Information may be shared only in these cases:</p>
+            <ul>
+                <li>Between driver and passenger upon booking acceptance (name and phone only)</li>
+                <li>With app administration for support purposes</li>
+                <li>By court order under Algerian law</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🛡️ Data Protection</h2>
+            <ul>
+                <li>Passwords are encrypted and inaccessible</li>
+                <li>Communications encrypted via HTTPS</li>
+                <li>Strict Firestore security rules</li>
+                <li>Role-based access control (driver, passenger, admin)</li>
+                <li>Fraud detection and violation system</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>👤 User Rights</h2>
+            <ul>
+                <li>✅ Modify your personal data at any time</li>
+                <li>✅ Delete your account permanently from within the app</li>
+                <li>✅ Request a copy of your data</li>
+                <li>✅ Disable notifications from phone settings</li>
+                <li>✅ Contact administration through social media pages</li>
+            </ul>
+            <div class="highlight">
+                <p>⚠️ When deleting your account, all associated data is permanently removed.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📱 Notifications & Analytics</h2>
+            <p>We use:</p>
+            <ul>
+                <li><strong>OneSignal</strong>: Push notifications</li>
+                <li><strong>Firebase Cloud Messaging</strong>: In-app notifications</li>
+            </ul>
+            <p>We do not use cookies. We do not use advanced analytics or location tracking.</p>
+        </div>
+
+        <div class="card">
+            <h2>👶 Children's Privacy</h2>
+            <div class="highlight">
+                <p>⚠️ This app is <strong>not intended for users under 18 years old</strong>. We do not knowingly collect children's data. Accounts of underage users will be immediately deleted upon discovery.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📞 Contact Us</h2>
+            <p>For any privacy-related inquiries or complaints:</p>
+            <ul>
+                <li>📧 Through official social media pages in the app</li>
+                <li>📱 Through the "Contact Us" section in the app</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>📋 Terms and Conditions</h2>
+            <ol>
+                <li>The app provides an electronic platform for communication between drivers and passengers only.</li>
+                <li>All users must provide accurate and truthful information.</li>
+                <li>The driver is responsible for trip information accuracy; the passenger is responsible for verifying details.</li>
+                <li>Abuse, threats, or inappropriate behavior is prohibited.</li>
+                <li>Creating fake trips or providing misleading information is prohibited.</li>
+                <li>Misuse of the rating system is prohibited.</li>
+                <li>Administration reserves the right to warn, restrict, suspend, or ban violating accounts.</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2>🛡️ Disclaimer</h2>
+            <ul>
+                <li>The app is an intermediary platform only.</li>
+                <li>Administration is not responsible for accidents, injuries, damages, or losses.</li>
+                <li>Administration is not responsible for user behavior or punctuality.</li>
+                <li>Administration is not responsible for lost, stolen, or damaged belongings.</li>
+                <li>All financial transactions between users are their personal responsibility.</li>
+                <li>All users agree to use the app at their full personal responsibility.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔄 Policy Updates</h2>
+            <p>We may update this policy periodically. You will be notified of significant changes through the app.</p>
+            <div class="highlight">
+                <p>📅 Last updated: <strong>June 2025</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━ FRANÇAIS ━━━━━━━━━━━━━━━━━━━━ -->
+    <div id="fr" class="content" dir="ltr">
+        <div class="card">
+            <h2>📋 Politique de Confidentialité, Conditions Générales</h2>
+            <p>Dernière mise à jour : Juin 2025</p>
+        </div>
+
+        <div class="card">
+            <h2>🚗 À propos de l'application</h2>
+            <p>SIWEDYI est une application algérienne de covoiturage qui connecte les conducteurs aux passagers pour faciliter les déplacements entre les villes algériennes. L'application sert uniquement de plateforme intermédiaire de communication.</p>
+        </div>
+
+        <div class="card">
+            <h2>📊 Données collectées</h2>
+            <h3>Données d'inscription :</h3>
+            <ul>
+                <li>Nom complet</li>
+                <li>Numéro de téléphone</li>
+                <li>Adresse e-mail</li>
+                <li>Mot de passe (chiffré)</li>
+                <li>Type de compte (conducteur ou passager)</li>
+            </ul>
+            <h3>Données supplémentaires du conducteur :</h3>
+            <ul>
+                <li>Type de véhicule</li>
+                <li>Nombre de places disponibles</li>
+                <li>Ville de résidence</li>
+            </ul>
+            <h3>Données d'utilisation :</h3>
+            <ul>
+                <li>Détails des trajets (itinéraire, date, heure, prix)</li>
+                <li>Réservations et leur statut</li>
+                <li>Évaluations et commentaires</li>
+                <li>Notifications</li>
+            </ul>
+            <h3>Données techniques :</h3>
+            <ul>
+                <li>Token FCM pour les notifications</li>
+                <li>Identifiant OneSignal</li>
+                <li>Informations sur l'appareil (OS, version)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Pourquoi nous collectons ces données</h2>
+            <ul>
+                <li>Pour créer et gérer votre compte</li>
+                <li>Pour permettre la publication de trajets ou la réservation</li>
+                <li>Pour envoyer des notifications importantes</li>
+                <li>Pour permettre la communication entre conducteur et passager</li>
+                <li>Pour maintenir le système d'évaluation</li>
+                <li>Pour prévenir la fraude et protéger les utilisateurs</li>
+                <li>Pour gérer les abonnements (conducteurs)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔒 Comment nous stockons vos données</h2>
+            <div class="highlight">
+                <p>Nous utilisons les services <strong>Google Firebase</strong> :</p>
+                <ul>
+                    <li><strong>Firebase Authentication</strong> : Connexion sécurisée</li>
+                    <li><strong>Cloud Firestore</strong> : Stockage chiffré</li>
+                    <li><strong>Firebase Cloud Messaging</strong> : Notifications</li>
+                </ul>
+            </div>
+            <p>Toutes les données sont stockées sur les serveurs sécurisés de Google.</p>
+        </div>
+
+        <div class="card">
+            <h2>🤝 Partage des données</h2>
+            <p><strong>Nous ne vendons ni ne partageons vos données personnelles.</strong></p>
+            <ul>
+                <li>Entre conducteur et passager lors de l'acceptation (nom et téléphone uniquement)</li>
+                <li>Avec l'administration pour le support</li>
+                <li>Par ordonnance judiciaire selon la loi algérienne</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🛡️ Protection des données</h2>
+            <ul>
+                <li>Mots de passe chiffrés et inaccessibles</li>
+                <li>Communications chiffrées via HTTPS</li>
+                <li>Règles de sécurité strictes Firestore</li>
+                <li>Contrôle d'accès basé sur les rôles</li>
+                <li>Système de détection de fraude</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>👤 Droits de l'utilisateur</h2>
+            <ul>
+                <li>✅ Modifier vos données personnelles à tout moment</li>
+                <li>✅ Supprimer votre compte définitivement depuis l'application</li>
+                <li>✅ Demander une copie de vos données</li>
+                <li>✅ Désactiver les notifications</li>
+                <li>✅ Contacter l'administration via les réseaux sociaux</li>
+            </ul>
+            <div class="highlight">
+                <p>⚠️ La suppression du compte entraîne la suppression définitive de toutes les données associées.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📱 Notifications et analyses</h2>
+            <ul>
+                <li><strong>OneSignal</strong> : Notifications push</li>
+                <li><strong>Firebase Cloud Messaging</strong> : Notifications in-app</li>
+            </ul>
+            <p>Nous n'utilisons pas de cookies ni de suivi de localisation.</p>
+        </div>
+
+        <div class="card">
+            <h2>👶 Confidentialité des enfants</h2>
+            <div class="highlight">
+                <p>⚠️ Cette application <strong>n'est pas destinée aux moins de 18 ans</strong>. Les comptes mineurs découverts seront immédiatement supprimés.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📞 Nous contacter</h2>
+            <ul>
+                <li>📧 Via les pages officielles des réseaux sociaux dans l'application</li>
+                <li>📱 Via la section "Contactez-nous" de l'application</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>📋 Conditions Générales</h2>
+            <ol>
+                <li>L'application fournit une plateforme de communication entre conducteurs et passagers uniquement.</li>
+                <li>Tous les utilisateurs doivent fournir des informations exactes.</li>
+                <li>Le conducteur est responsable de l'exactitude des informations du trajet.</li>
+                <li>Les abus, menaces ou comportements inappropriés sont interdits.</li>
+                <li>La création de faux trajets est interdite.</li>
+                <li>L'abus du système d'évaluation est interdit.</li>
+                <li>L'administration se réserve le droit de sanctionner les comptes en infraction.</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2>🛡️ Avis de non-responsabilité</h2>
+            <ul>
+                <li>L'application est une plateforme intermédiaire uniquement.</li>
+                <li>L'administration n'est pas responsable des accidents, blessures ou dommages.</li>
+                <li>L'administration n'est pas responsable du comportement des utilisateurs.</li>
+                <li>L'administration n'est pas responsable de la perte ou du vol de bagages.</li>
+                <li>Toutes les transactions financières relèvent de la responsabilité des utilisateurs.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔄 Mises à jour de la politique</h2>
+            <p>Cette politique peut être mise à jour périodiquement.</p>
+            <div class="highlight">
+                <p>📅 Dernière mise à jour : <strong>Juin 2025</strong></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    <p>© 2025 SIWEDYI - جميع الحقوق محفوظة | All Rights Reserved | Tous droits réservés</p>
+    <p>🇩🇿 صُنع في الجزائر | Made in Algeria | Fabriqué en Algérie</p>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById(lang).classList.add('active');
+        event.target.classList.add('active');
+        document.body.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    }
+</script>
+
+</body>
+</html>
